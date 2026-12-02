@@ -1762,11 +1762,6 @@
            カード1枚分の占有幅（88%＋6%＋6%）は100%のままなので、
            カルーセルの translateX(-100%×番号) の計算はそのまま合う */
         .guide-card{ flex:0 0 88%; width:88%; max-width:88%; margin:0 6%; border-radius:12px; }
-        /* スマホだけ：今無料期間中の「売れない時の診断＆改善ハンドブック」を
-           カルーセルの1番目に表示する。flex の order で先頭へ移すだけなので、
-           カルーセルの translateX(-100%×番号) の計算と枚数（1 / 4）はそのまま合う。
-           PC（グリッド表示）にはこの指定は効かず、並び順は変更しない */
-        .guide-card--handbook{ order:-1; }
         /* スマホでも表紙を大きくし、カードの高さいっぱいに伸ばす（align-self:stretch は基本ルールから引き継ぐ）。
            上マージン8px＝本文の上パディング、下マージン10px＝本文の下パディングにそろえて、
            表紙の上端＝タイトル上端、表紙の下端＝目次ボタン下端に一致させる */
@@ -3581,8 +3576,7 @@
               <h3>売れない時の診断＆改善ハンドブック</h3>
               <p class="guide-desc">売れない理由を見つけて、次の商品づくりに活かすヒント</p>
               <div class="guide-price-block">
-                <p class="guide-price"><s>980円</s><span class="free-word">無料</span></p>
-                <p class="guide-free-note">11月30日まで期間限定で無料プレゼント中</p>
+                <p class="guide-price">980円</p>
               </div>
               <button type="button" class="guide-toc-btn" data-toc-src="assets/guide-toc-1.jpg" data-toc-title="売れない時の診断＆改善ハンドブック">目次を見る</button>
             </div>
